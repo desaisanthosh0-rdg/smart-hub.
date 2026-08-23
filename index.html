@@ -1,0 +1,1263 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>SmartHub AI</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <!-- LOGIN PAGE -->
+
+    <div id="loginPage" class="login-page">
+
+        <div class="login-card">
+
+            <div class="logo-large">
+                <span class="logo-icon">◈</span>
+                <h1>SMARTHUB<span>AI</span></h1>
+            </div>
+
+            <p class="subtitle">
+                One Intelligent Platform. Five Smart Solutions.
+            </p>
+
+            <div class="login-form">
+
+                <label>USERNAME</label>
+
+                <input
+                    type="text"
+                    id="username"
+                    placeholder="Enter your name">
+
+                <button onclick="login()">
+                    Enter SmartHub →
+                </button>
+
+            </div>
+
+            <p class="demo-text">
+                Intelligent Digital Command Center
+            </p>
+
+        </div>
+
+    </div>
+
+
+    <!-- MAIN APP -->
+
+    <div id="app" class="app hidden">
+
+        <!-- SIDEBAR -->
+
+        <aside class="sidebar">
+
+            <div class="sidebar-logo">
+
+                <div class="mini-logo">◈</div>
+
+                <div>
+                    <h2>SMARTHUB</h2>
+                    <span>AI COMMAND CENTER</span>
+                </div>
+
+            </div>
+
+
+            <nav>
+
+                <button class="nav-item active"
+                    onclick="showPage('dashboard', this)">
+                    <span>▦</span>
+                    Dashboard
+                </button>
+
+                <div class="nav-title">INTELLIGENCE MODULES</div>
+
+                <button class="nav-item"
+                    onclick="showPage('techfix', this)">
+                    <span>⚙</span>
+                    TechFix AI
+                </button>
+
+                <button class="nav-item"
+                    onclick="showPage('cyber', this)">
+                    <span>◉</span>
+                    CyberGuard
+                </button>
+
+                <button class="nav-item"
+                    onclick="showPage('system', this)">
+                    <span>▣</span>
+                    System Monitor
+                </button>
+
+                <button class="nav-item"
+                    onclick="showPage('medicine', this)">
+                    <span>✚</span>
+                    Medicine
+                </button>
+
+                <button class="nav-item"
+                    onclick="showPage('study', this)">
+                    <span>◫</span>
+                    Study AI
+                </button>
+
+            </nav>
+
+
+            <div class="sidebar-bottom">
+
+                <button class="nav-item"
+                    onclick="showPage('notifications', this)">
+                    <span>◌</span>
+                    Notifications
+                </button>
+
+                <button class="nav-item"
+                    onclick="logout()">
+                    <span>↪</span>
+                    Logout
+                </button>
+
+            </div>
+
+        </aside>
+
+
+        <!-- MAIN CONTENT -->
+
+        <main class="main-content">
+
+            <!-- TOPBAR -->
+
+            <header class="topbar">
+
+                <div>
+
+                    <p class="top-label">
+                        SMART SYSTEM OVERVIEW
+                    </p>
+
+                    <h1 id="pageTitle">
+                        Dashboard
+                    </h1>
+
+                </div>
+
+
+                <div class="top-user">
+
+                    <div class="status-dot"></div>
+
+                    <span id="welcomeUser">
+                        User
+                    </span>
+
+                    <div class="avatar">
+                        U
+                    </div>
+
+                </div>
+
+            </header>
+
+
+            <!-- DASHBOARD -->
+
+            <section id="dashboard" class="page active-page">
+
+                <div class="welcome-section">
+
+                    <div>
+
+                        <p class="eyebrow">
+                            DIGITAL COMMAND CENTER
+                        </p>
+
+                        <h2>
+                            Welcome back,
+                            <span id="dashboardUser">
+                                User
+                            </span>
+                            <span class="wave">👋</span>
+                        </h2>
+
+                        <p>
+                            Monitor your activities and access all
+                            intelligent tools from one unified platform.
+                        </p>
+
+                    </div>
+
+
+                    <div class="system-live">
+
+                        <span class="pulse"></span>
+
+                        ALL SYSTEMS OPERATIONAL
+
+                    </div>
+
+                </div>
+
+
+                <!-- STATS -->
+
+                <div class="stats-grid">
+
+                    <div class="stat-card">
+
+                        <div class="stat-icon blue">
+                            ◈
+                        </div>
+
+                        <div>
+
+                            <p>ACTIVE MODULES</p>
+
+                            <h3>5 <span>/ 5</span></h3>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="stat-card">
+
+                        <div class="stat-icon purple">
+                            ✓
+                        </div>
+
+                        <div>
+
+                            <p>COMPLETED TASKS</p>
+
+                            <h3 id="completedCount">
+                                0
+                            </h3>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="stat-card">
+
+                        <div class="stat-icon cyan">
+                            ≋
+                        </div>
+
+                        <div>
+
+                            <p>ACTIVITY SCORE</p>
+
+                            <h3 id="activityScore">
+                                100%
+                            </h3>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="stat-card">
+
+                        <div class="stat-icon green">
+                            ●
+                        </div>
+
+                        <div>
+
+                            <p>SYSTEM STATUS</p>
+
+                            <h3 class="healthy">
+                                HEALTHY
+                            </h3>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- MODULES -->
+
+                <div class="section-header">
+
+                    <div>
+
+                        <p class="eyebrow">
+                            UNIFIED INTELLIGENCE
+                        </p>
+
+                        <h2>Smart Modules</h2>
+
+                    </div>
+
+                    <span>
+                        5 MODULES AVAILABLE
+                    </span>
+
+                </div>
+
+
+                <div class="modules-grid">
+
+
+                    <div class="module-card">
+
+                        <div class="module-top">
+
+                            <div class="module-icon tech">
+                                ⚙
+                            </div>
+
+                            <span class="module-status">
+                                ACTIVE
+                            </span>
+
+                        </div>
+
+                        <h3>TechFix AI</h3>
+
+                        <p>
+                            Intelligent technology diagnostics
+                            and guided troubleshooting.
+                        </p>
+
+                        <div class="module-footer">
+
+                            <span>AI DIAGNOSTIC ENGINE</span>
+
+                            <button onclick="openModule('techfix')">
+                                Open →
+                            </button>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="module-card">
+
+                        <div class="module-top">
+
+                            <div class="module-icon cyber">
+                                ◉
+                            </div>
+
+                            <span class="module-status">
+                                ACTIVE
+                            </span>
+
+                        </div>
+
+                        <h3>CyberGuard</h3>
+
+                        <p>
+                            Analyze security risks and improve
+                            cybersecurity awareness.
+                        </p>
+
+                        <div class="module-footer">
+
+                            <span>SECURITY CENTER</span>
+
+                            <button onclick="openModule('cyber')">
+                                Open →
+                            </button>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="module-card">
+
+                        <div class="module-top">
+
+                            <div class="module-icon system">
+                                ▣
+                            </div>
+
+                            <span class="module-status">
+                                LIVE
+                            </span>
+
+                        </div>
+
+                        <h3>System Monitor</h3>
+
+                        <p>
+                            Visualize performance metrics and
+                            device health information.
+                        </p>
+
+                        <div class="module-footer">
+
+                            <span>MONITORING ENGINE</span>
+
+                            <button onclick="openModule('system')">
+                                Open →
+                            </button>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="module-card">
+
+                        <div class="module-top">
+
+                            <div class="module-icon medicine">
+                                ✚
+                            </div>
+
+                            <span class="module-status">
+                                READY
+                            </span>
+
+                        </div>
+
+                        <h3>Medicine</h3>
+
+                        <p>
+                            Manage schedules and track your
+                            medicine routine.
+                        </p>
+
+                        <div class="module-footer">
+
+                            <span>REMINDER SYSTEM</span>
+
+                            <button onclick="openModule('medicine')">
+                                Open →
+                            </button>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="module-card">
+
+                        <div class="module-top">
+
+                            <div class="module-icon study">
+                                ◫
+                            </div>
+
+                            <span class="module-status">
+                                AI READY
+                            </span>
+
+                        </div>
+
+                        <h3>Smart Study AI</h3>
+
+                        <p>
+                            Generate intelligent study plans
+                            and track progress.
+                        </p>
+
+                        <div class="module-footer">
+
+                            <span>PLANNING ENGINE</span>
+
+                            <button onclick="openModule('study')">
+                                Open →
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- TECHFIX -->
+
+            <section id="techfix" class="page">
+
+                <div class="module-heading">
+
+                    <div>
+
+                        <p class="eyebrow">
+                            INTELLIGENT TROUBLESHOOTING
+                        </p>
+
+                        <h2>TechFix AI</h2>
+
+                        <p>
+                            Analyze technology problems and receive
+                            recommended solutions.
+                        </p>
+
+                    </div>
+
+                    <div class="engine-badge">
+                        AI ENGINE ONLINE
+                    </div>
+
+                </div>
+
+
+                <div class="two-column">
+
+                    <div class="panel">
+
+                        <h3>Run Diagnostic</h3>
+
+                        <label>DEVICE TYPE</label>
+
+                        <select id="deviceType">
+
+                            <option>Laptop</option>
+                            <option>Desktop</option>
+                            <option>Mobile</option>
+                            <option>Network</option>
+                            <option>Software</option>
+                            <option>Programming</option>
+
+                        </select>
+
+
+                        <label>DESCRIBE THE PROBLEM</label>
+
+                        <textarea
+                            id="techProblem"
+                            placeholder="Example: My laptop becomes very slow when applications are running...">
+                        </textarea>
+
+                        <button class="primary-btn"
+                            onclick="analyzeTech()">
+
+                            Run AI Diagnostic →
+
+                        </button>
+
+                    </div>
+
+
+                    <div class="panel diagnostic-panel">
+
+                        <div id="techEmpty" class="empty-state">
+
+                            <div class="scan-circle">
+                                ◈
+                            </div>
+
+                            <h3>Diagnostic Engine Ready</h3>
+
+                            <p>
+                                Submit a technology problem to start
+                                intelligent analysis.
+                            </p>
+
+                        </div>
+
+
+                        <div id="techResult" class="hidden">
+
+                            <div class="result-top">
+
+                                <div>
+
+                                    <p>DIAGNOSTIC REPORT</p>
+
+                                    <h3 id="techCategory">
+                                        Performance
+                                    </h3>
+
+                                </div>
+
+                                <div class="confidence">
+
+                                    <strong id="confidenceValue">
+                                        94%
+                                    </strong>
+
+                                    <span>CONFIDENCE</span>
+
+                                </div>
+
+                            </div>
+
+
+                            <div class="severity-row">
+
+                                <span>SEVERITY</span>
+
+                                <strong id="severityValue">
+                                    MEDIUM
+                                </strong>
+
+                            </div>
+
+
+                            <h4>Possible Causes</h4>
+
+                            <ul id="causeList"></ul>
+
+                            <h4>Recommended Solutions</h4>
+
+                            <ol id="solutionList"></ol>
+
+                            <button class="secondary-btn"
+                                onclick="markTaskComplete()">
+
+                                ✓ Mark as Solved
+
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- CYBERGUARD -->
+
+            <section id="cyber" class="page">
+
+                <div class="module-heading">
+
+                    <div>
+
+                        <p class="eyebrow">
+                            CYBERSECURITY AWARENESS
+                        </p>
+
+                        <h2>CyberGuard</h2>
+
+                        <p>
+                            Improve your security awareness with
+                            intelligent safety tools.
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <div class="security-score">
+
+                    <div class="score-circle">
+
+                        <span id="securityScore">
+                            78
+                        </span>
+
+                        <small>/100</small>
+
+                    </div>
+
+                    <div>
+
+                        <p class="eyebrow">
+                            CURRENT SECURITY SCORE
+                        </p>
+
+                        <h2>Security Status: Moderate</h2>
+
+                        <p>
+                            Complete security checks to improve
+                            your awareness score.
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <div class="cyber-grid">
+
+
+                    <div class="panel">
+
+                        <p class="panel-label">
+                            SECURITY TOOL 01
+                        </p>
+
+                        <h3>Password Strength Analyzer</h3>
+
+                        <input
+                            type="password"
+                            id="passwordInput"
+                            placeholder="Enter a password to test">
+
+                        <div id="passwordResult"
+                            class="analysis-result">
+
+                            Enter a password for analysis.
+
+                        </div>
+
+                        <button class="primary-btn"
+                            onclick="checkPassword()">
+
+                            Analyze Password
+
+                        </button>
+
+                        <small class="warning-text">
+                            Passwords are not stored.
+                        </small>
+
+                    </div>
+
+
+                    <div class="panel">
+
+                        <p class="panel-label">
+                            SECURITY TOOL 02
+                        </p>
+
+                        <h3>Suspicious URL Checker</h3>
+
+                        <input
+                            type="text"
+                            id="urlInput"
+                            placeholder="https://example.com">
+
+                        <div id="urlResult"
+                            class="analysis-result">
+
+                            Enter a URL for basic analysis.
+
+                        </div>
+
+                        <button class="primary-btn"
+                            onclick="checkURL()">
+
+                            Analyze URL
+
+                        </button>
+
+                        <small class="warning-text">
+                            Educational analysis only. Not a guarantee
+                            of safety.
+                        </small>
+
+                    </div>
+
+
+                    <div class="panel cyber-wide">
+
+                        <p class="panel-label">
+                            PHISHING AWARENESS TEST
+                        </p>
+
+                        <h3>Can you identify the threat?</h3>
+
+                        <p class="scenario">
+
+                            "Your bank sends an urgent email asking
+                            you to click a link and verify your password
+                            immediately."
+
+                        </p>
+
+                        <button class="secondary-btn"
+                            onclick="phishingAnswer(false)">
+                            Safe
+                        </button>
+
+                        <button class="danger-btn"
+                            onclick="phishingAnswer(true)">
+                            Suspicious
+                        </button>
+
+                        <div id="phishingResult"
+                            class="quiz-result">
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- SYSTEM MONITOR -->
+
+            <section id="system" class="page">
+
+                <div class="module-heading">
+
+                    <div>
+
+                        <p class="eyebrow">
+                            DEMO MONITORING DATA
+                        </p>
+
+                        <h2>System Health Monitor</h2>
+
+                        <p>
+                            Visualize device performance and health.
+                        </p>
+
+                    </div>
+
+                    <button class="primary-btn"
+                        onclick="refreshSystem()">
+                        ↻ Refresh Metrics
+                    </button>
+
+                </div>
+
+
+                <div class="metrics-grid">
+
+                    <div class="metric-card">
+
+                        <p>CPU USAGE</p>
+
+                        <h2 id="cpuValue">45%</h2>
+
+                        <div class="progress">
+                            <div id="cpuBar"
+                                class="progress-bar"
+                                style="width:45%">
+                            </div>
+                        </div>
+
+                    </div>
+
+
+                    <div class="metric-card">
+
+                        <p>MEMORY USAGE</p>
+
+                        <h2 id="memoryValue">62%</h2>
+
+                        <div class="progress">
+                            <div id="memoryBar"
+                                class="progress-bar purple-bar"
+                                style="width:62%">
+                            </div>
+                        </div>
+
+                    </div>
+
+
+                    <div class="metric-card">
+
+                        <p>STORAGE</p>
+
+                        <h2 id="storageValue">78%</h2>
+
+                        <div class="progress">
+                            <div id="storageBar"
+                                class="progress-bar cyan-bar"
+                                style="width:78%">
+                            </div>
+                        </div>
+
+                    </div>
+
+
+                    <div class="metric-card">
+
+                        <p>NETWORK</p>
+
+                        <h2 id="networkValue">
+                            ONLINE
+                        </h2>
+
+                        <span class="online-text">
+                            ● CONNECTED
+                        </span>
+
+                    </div>
+
+                </div>
+
+
+                <div class="panel system-analysis">
+
+                    <div>
+
+                        <p class="panel-label">
+                            AI SYSTEM ANALYSIS
+                        </p>
+
+                        <h2 id="healthTitle">
+                            System Performance Stable
+                        </h2>
+
+                        <p id="healthDescription">
+                            Your demo system metrics indicate normal
+                            performance levels.
+                        </p>
+
+                    </div>
+
+                    <div class="health-score">
+
+                        <span id="healthScore">86</span>
+
+                        <small>HEALTH SCORE</small>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- MEDICINE -->
+
+            <section id="medicine" class="page">
+
+                <div class="module-heading">
+
+                    <div>
+
+                        <p class="eyebrow">
+                            MEDICINE MANAGEMENT
+                        </p>
+
+                        <h2>Medicine Reminder</h2>
+
+                        <p>
+                            Organize your medicine schedule and
+                            track completion.
+                        </p>
+
+                    </div>
+
+                    <button class="primary-btn"
+                        onclick="toggleMedicineForm()">
+
+                        + Add Medicine
+
+                    </button>
+
+                </div>
+
+
+                <div id="medicineForm"
+                    class="panel hidden">
+
+                    <h3>Add New Medicine</h3>
+
+                    <div class="form-grid">
+
+                        <input
+                            id="medicineName"
+                            placeholder="Medicine Name">
+
+                        <input
+                            id="medicineDosage"
+                            placeholder="Dosage">
+
+                        <input
+                            id="medicineTime"
+                            type="time">
+
+                        <select id="medicineFrequency">
+
+                            <option>Daily</option>
+                            <option>Twice Daily</option>
+                            <option>Weekly</option>
+
+                        </select>
+
+                    </div>
+
+                    <button class="primary-btn"
+                        onclick="addMedicine()">
+
+                        Save Medicine
+
+                    </button>
+
+                </div>
+
+
+                <div class="medicine-layout">
+
+                    <div class="panel">
+
+                        <div class="panel-header">
+
+                            <div>
+
+                                <p class="panel-label">
+                                    TODAY'S SCHEDULE
+                                </p>
+
+                                <h3>Medicine Timeline</h3>
+
+                            </div>
+
+                        </div>
+
+                        <div id="medicineList"
+                            class="medicine-list">
+
+                            <div class="empty-state small-empty">
+
+                                <p>
+                                    No medicines added yet.
+                                </p>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="panel adherence">
+
+                        <p class="panel-label">
+                            WEEKLY ADHERENCE
+                        </p>
+
+                        <div class="adherence-number"
+                            id="adherenceValue">
+
+                            0%
+
+                        </div>
+
+                        <div class="progress">
+                            <div id="adherenceBar"
+                                class="progress-bar"
+                                style="width:0%">
+                            </div>
+                        </div>
+
+                        <p>
+                            Mark medicines as taken to track your
+                            routine.
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <p class="medical-disclaimer">
+
+                    ⚠ This application is a reminder and organization
+                    tool. It does not provide medical advice.
+
+                </p>
+
+            </section>
+
+
+            <!-- STUDY -->
+
+            <section id="study" class="page">
+
+                <div class="module-heading">
+
+                    <div>
+
+                        <p class="eyebrow">
+                            INTELLIGENT LEARNING SYSTEM
+                        </p>
+
+                        <h2>Smart Study AI</h2>
+
+                        <p>
+                            Generate a personalized study focus plan.
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <div class="study-layout">
+
+                    <div class="panel">
+
+                        <h3>Generate Study Plan</h3>
+
+                        <label>SUBJECT</label>
+
+                        <input
+                            id="studySubject"
+                            placeholder="Example: Data Structures">
+
+                        <label>EXAM DATE</label>
+
+                        <input
+                            type="date"
+                            id="examDate">
+
+                        <label>TOPICS</label>
+
+                        <textarea
+                            id="studyTopics"
+                            placeholder="Example: Trees, Graphs, Sorting">
+                        </textarea>
+
+                        <label>AVAILABLE STUDY HOURS</label>
+
+                        <input
+                            type="number"
+                            id="studyHours"
+                            placeholder="Example: 3">
+
+                        <button class="primary-btn"
+                            onclick="generateStudyPlan()">
+
+                            Generate Study Plan →
+
+                        </button>
+
+                    </div>
+
+
+                    <div class="panel">
+
+                        <div id="studyEmpty"
+                            class="empty-state">
+
+                            <div class="scan-circle">
+                                ◫
+                            </div>
+
+                            <h3>Study AI Ready</h3>
+
+                            <p>
+                                Enter your details to generate a
+                                study focus plan.
+                            </p>
+
+                        </div>
+
+
+                        <div id="studyResult"
+                            class="hidden">
+
+                            <p class="panel-label">
+                                AI RECOMMENDATION
+                            </p>
+
+                            <h2 id="studyRecommendation"></h2>
+
+                            <div class="study-info">
+
+                                <div>
+
+                                    <span>SUBJECT</span>
+
+                                    <strong id="resultSubject"></strong>
+
+                                </div>
+
+                                <div>
+
+                                    <span>AVAILABLE HOURS</span>
+
+                                    <strong id="resultHours"></strong>
+
+                                </div>
+
+                            </div>
+
+                            <h4>Today's Study Plan</h4>
+
+                            <ul id="studyPlanList"></ul>
+
+                            <button class="secondary-btn"
+                                onclick="markTaskComplete()">
+
+                                ✓ Mark Study Complete
+
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- NOTIFICATIONS -->
+
+            <section id="notifications" class="page">
+
+                <div class="module-heading">
+
+                    <div>
+
+                        <p class="eyebrow">
+                            ACTIVITY CENTER
+                        </p>
+
+                        <h2>Notifications</h2>
+
+                    </div>
+
+                </div>
+
+                <div id="notificationList"
+                    class="notifications-list">
+
+                    <div class="notification-item">
+
+                        <div class="notification-icon">
+                            ◈
+                        </div>
+
+                        <div>
+
+                            <h3>Welcome to SmartHub AI</h3>
+
+                            <p>
+                                Your intelligent command center is ready.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+        </main>
+
+    </div>
+
+
+    <!-- TOAST -->
+
+    <div id="toast" class="toast">
+        Action completed successfully
+    </div>
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
